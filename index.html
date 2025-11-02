@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>calculator</title>
+</head>
+<body>
+    <div id="calculator">
+        <input type="text" id="screen" readonly placeholder="0">
+        <div id="button-box">
+            <Button class="operators" onclick="backspace()">AC</Button>
+            <Button class="operators" onclick="clearDisplay()">clr</Button>
+            <Button class="operators" onclick="appendtodisplay('%')">%</Button>
+            <Button class="operators" onclick="appendtodisplay('/')">/</Button>
+            <Button class="numbers" onclick="appendtodisplay('7')">7</Button>
+            <Button class="numbers" onclick="appendtodisplay('8')">8</Button>
+            <Button class="numbers" onclick="appendtodisplay('9')">9</Button>
+            <Button class="operators" onclick="appendtodisplay('*')">x</Button>
+            <Button class="numbers" onclick="appendtodisplay('4')">4</Button>
+            <Button class="numbers" onclick="appendtodisplay('5')">5</Button>
+            <Button class="numbers" onclick="appendtodisplay('6')">6</Button>
+            <Button class="operators" onclick="appendtodisplay('-')">-</Button>
+            <Button class="numbers" onclick="appendtodisplay('1')">1</Button>
+            <Button class="numbers" onclick="appendtodisplay('2')">2</Button>
+            <button class="numbers" onclick="appendtodisplay('3')">3</button>
+            <Button class="operators" onclick="appendtodisplay('+')">+</Button>
+            <Button class="numbers" id="zero" onclick="appendtodisplay('0')">0</Button>
+            <Button class="numbers" onclick="appendtodisplay('.')">.</Button>
+            <Button class="operators" onclick="equal()">=</Button>
+            
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

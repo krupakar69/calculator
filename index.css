@@ -1,0 +1,125 @@
+body{
+margin: 0;
+font-family: sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+#calculator{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 75vh;
+width: 50vh;
+ 
+
+background: rgba(255, 255, 255, 0.1);
+border: 1px solid rgba(255, 255, 255, 0.2);
+border-radius: 15px;
+padding: 20px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+
+}
+#screen{
+ position: absolute;
+ top: 15%;
+ height: 9%;
+ width: 23%;
+
+ background: linear-gradient(145deg, rgba(40, 40, 40, 0.9), rgba(15, 15, 15, 0.8));
+  color: #feffff;
+  font-size: 28px;
+  text-align: right;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 10px rgba(19, 20, 20, 0.3),
+  0 0 15px rgba(25, 27, 26, 0.2);
+  border: 1px solid rgba(8, 10, 10, 0.2);
+  overflow: hidden;
+}
+#button-box {
+ display: flex;
+ flex-wrap: wrap;
+ border: 2px solid black;
+ position: absolute;
+ bottom: 100px;
+ width: 45vh;
+ justify-content: space-evenly;
+ align-items: center;
+ height: 50vh;
+
+ background: rgba(255, 255, 255, 0.05);
+  color: #121204;
+  font-size: 20px;
+  border: 1px solid rgba(12, 11, 1, 0.3);
+  border-radius: 12px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 3px 10px rgba(36, 34, 4, 0.118);
+}
+button{
+ background: #2c2c2c;
+  color: #fff;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 8px;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  width: 70px;
+}
+.operators {
+  background: #fbca1f;
+  font-family: inherit;
+  padding: 0.6em 1.3em;
+  font-weight: 900;
+  font-size: 18px;
+  border: 3px solid black;
+  border-radius: 0.4em;
+  box-shadow: 0.1em 0.1em;
+  cursor: pointer;
+}
+.operators:hover{
+ transform: translate(-0.05em, -0.05em);
+  box-shadow: 0.15em 0.15em;
+}
+.operators:active{
+ transform: translate(0.05em, 0.05em);
+  box-shadow: 0.05em 0.05em;
+}
+.numbers {
+ cursor: pointer;
+  padding: 1em;
+  font-size: 1em;
+  aspect-ratio: 1/0.25;
+  color: white;
+  background: #212121;
+  background-size: cover;
+  background-blend-mode: overlay;
+  border-radius: 0.5em;
+  outline: 0.1em solid #353535;
+  border: 0;
+  box-shadow: 0 0 1em 1em rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+.numbers:hover {
+ transform: scale(1.1);
+  box-shadow: 0 0 1em 0.45em rgba(0, 0, 0, 0.1);
+  background: linear-gradient(45deg, #212121, #252525);
+  background: radial-gradient(
+ circle at bottom,
+ rgba(50, 100, 180, 0.5) 10%,
+ #212121 70%)
+}
+#zero {
+ width: 150px;
+}
+
+
+
